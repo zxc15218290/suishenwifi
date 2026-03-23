@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>极速随身WiFi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #1f2937;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 头部 */
+        .hero {
+            background: linear-gradient(135deg, #1e3c72 0%, #2b4c7c 100%);
+            border-radius: 28px;
+            padding: 30px 20px;
+            text-align: center;
+            color: white;
+            margin-bottom: 24px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+        }
+
+        .hero h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.2);
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 40px;
+            font-size: 14px;
+            margin-top: 16px;
+        }
+
+        /* 卡片通用样式 */
+        .card {
+            background: white;
+            border-radius: 24px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+
+        .card h2 {
+            font-size: 20px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-left: 4px solid #2b4c7c;
+            padding-left: 12px;
+        }
+
+        /* 参数列表 */
+        .specs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .spec-item {
+            flex: 1;
+            min-width: 120px;
+            background: #f8fafc;
+            border-radius: 20px;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .spec-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1e3c72;
+        }
+
+        .spec-label {
+            font-size: 14px;
+            color: #4b5563;
+            margin-top: 4px;
+        }
+
+        /* 价格区 */
+        .price {
+            text-align: center;
+            margin: 16px 0;
+        }
+
+        .price-number {
+            font-size: 36px;
+            font-weight: bold;
+            color: #e11d48;
+        }
+
+        .price-unit {
+            font-size: 16px;
+            color: #6c757d;
+        }
+
+        .btn {
+            display: block;
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 14px;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 18px;
+            transition: background 0.2s;
+            margin-top: 16px;
+        }
+
+        .btn:hover {
+            background: #0f2b4f;
+        }
+
+        /* 底部 */
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #9ca3af;
+            margin-top: 32px;
+            padding: 16px;
+        }
+
+        /* 小图标（用emoji代替） */
+        .icon {
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部区域 -->
+        <div class="hero">
+            <h1>📶 极速随身WiFi</h1>
+            <p>全球上网 · 即插即用 · 不限速</p>
+            <div class="badge">🔥 今日特惠 限时5折</div>
+        </div>
+
+        <!-- 核心卖点卡片 -->
+        <div class="card">
+            <h2><span class="icon">⚡</span> 为什么选择我们</h2>
+            <ul style="margin-left: 20px; color: #374151;">
+                <li>✔ 支持全球150+国家/地区</li>
+                <li>✔ 三网智能切换，信号更稳</li>
+                <li>✔ 续航长达12小时</li>
+                <li>✔ 最多连接10台设备</li>
+            </ul>
+        </div>
+
+        <!-- 技术参数 -->
+        <div class="card">
+            <h2><span class="icon">📊</span> 技术参数</h2>
+            <div class="specs">
+                <div class="spec-item">
+                    <div class="spec-value">4G+</div>
+                    <div class="spec-label">网络制式</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">150Mbps</div>
+                    <div class="spec-label">峰值速率</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">3000mAh</div>
+                    <div class="spec-label">电池容量</div>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-value">≈50g</div>
+                    <div class="spec-label">重量</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 价格与购买 -->
+        <div class="card">
+            <h2><span class="icon">💰</span> 限时特惠</h2>
+            <div class="price">
+                <span class="price-number">¥199</span>
+                <span class="price-unit">/台</span>
+                <div style="text-decoration: line-through; color: #9ca3af; font-size: 14px;">原价 ¥399</div>
+            </div>
+            <a href="#" class="btn" id="buyBtn">立即抢购</a>
+            <p style="font-size: 12px; text-align: center; margin-top: 12px; color: #6c757d;">📦 全国包邮 · 7天无理由退换</p>
+        </div>
+
+        <!-- 底部 -->
+        <div class="footer">
+            © 2025 极速科技 | 客服热线 400-882-6688
+        </div>
+    </div>
+
+    <script>
+        // 简单的购买按钮提示（实际可替换为真实链接）
+        document.getElementById('buyBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('感谢关注！请复制链接在浏览器中打开：https://your-shop.com/wifi');
+            // 正式使用时改为跳转到购买页面
+            // window.location.href = 'https://your-shop.com/wifi';
+        });
+    </script>
+</body>
+</html>
